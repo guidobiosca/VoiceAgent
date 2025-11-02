@@ -1,0 +1,31 @@
+# Diccionario de ubicaciones del hospital
+aliases:
+  # UCI
+  "uci": "UCI Polivalente Edificio Helios Planta 8"
+  "cuidados intensivos": "UCI Polivalente Edificio Helios Planta 8"
+  "intensivos": "UCI Polivalente Edificio Helios Planta 8"
+  
+  # Radiología
+  "radio": "Servicio Radiodiagnóstico Edificio Principal Sótano 1"
+  "rayos": "Servicio Radiodiagnóstico Edificio Principal Sótano 1"
+  "rx": "Sala RX Edificio Principal Sótano 1"
+  "rx-1": "Sala RX-1 Edificio Principal Sótano 1"
+  "rx-2": "Sala RX-2 Edificio Principal Sótano 1"
+  "rx-3": "Sala RX-3 Edificio Principal Sótano 1"
+  
+  # TAC/TC
+  "tac": "Sala TC Edificio Principal Sótano 1"
+  "scanner": "Sala TC Edificio Principal Sótano 1"
+  "tc-1": "Sala TC-1 Edificio Principal Sótano 1"
+  
+  # Resonancia
+  "resonancia": "Sala RM Edificio Principal Sótano 1"
+  "rm": "Sala RM Edificio Principal Sótano 1"
+  
+  # Quirófanos
+  "quirófano": "Bloque Quirúrgico Planta 4"
+  "quirófano 1": "Quirófano 1 Bloque Quirúrgico Planta 4"
+  "q1": "Quirófano 1 Bloque Quirúrgico Planta 4"
+  
+  # Urgencias
+  "urgencias": "Servicio Urgencias Edificio Principal Planta Baja"

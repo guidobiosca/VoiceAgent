@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  voice-bridge:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - ELEVENLABS_API_KEY=${ELEVENLABS_API_KEY}
+      - ELEVENLABS_VOICE_ID=${ELEVENLABS_VOICE_ID}
+      - TWILIO_ACCOUNT_SID=${TWILIO_ACCOUNT_SID}
+      - TWILIO_AUTH_TOKEN=${TWILIO_AUTH_TOKEN}
+      - CLIENT_API_URL=${CLIENT_API_URL}
+      - CLIENT_API_KEY=${CLIENT_API_KEY}
+      - REDIS_URL=redis://redis:6379/0
+      - HOST=${HOST}
+      - PORT=8000
+      - LOG_LEVEL=${LOG_LEVEL}
+    depends_on:
+      - redis
+    restart: unless-stopped
+  
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    restart: unless-stopped
+
+volumes:
+  redis-data:

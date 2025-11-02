@@ -1,0 +1,21 @@
+# Acrónimos y abreviaturas médicas
+modalities:
+  "rx": "RX"
+  "rayos": "RX"
+  "tac": "TC"
+  "tc": "TC"
+  "rm": "RM"
+  "resonancia": "RM"
+  "eco": "ECO"
+  
+priorities:
+  "stat": "STAT"
+  "urgente": "URGENTE"
+  "normal": "PROGRAMADO"
+  "programado": "PROGRAMADO"
+  
+requirements:
+  "silla": "silla"
+  "camilla": "camilla"
+  "o2": "oxigeno"
+  "suero": "suero"
